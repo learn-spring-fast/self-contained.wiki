@@ -5,6 +5,7 @@ I'm your facilitator: [Cameron McKenzie](https://www.youtube.com/c/CameronMcKenz
 ## Today's Agenda
 
 Complete the [Code Scramble](https://github.com/learn-spring-fast/self-contained/wiki/Code-Scramble!)
+Introductions
 
 ## [Lecture:](https://www.rpacertified.com/acme/lecture.pdf)
 
