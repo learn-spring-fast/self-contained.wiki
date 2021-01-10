@@ -1,0 +1,27 @@
+# Welcome to the Spring Boot Course
+
+I'm your facilitator: [Cameron McKenzie](https://www.youtube.com/c/CameronMcKenziedotcom) (289) 314-5715
+
+## Today's Agenda
+
+Complete the [Code Scramble](https://github.com/learn-spring-fast/self-contained/wiki/Code-Scramble!)
+
+## Lecture:
+
+* Chapter 2: Introduction to Spring Boot
+* Chapter 3: Spring Web MVC
+* Chapter 4: Database Integration
+
+## Labs:
+
+* Lab 1: A RESTful API
+* Lab 2: Spring Web MVC
+* Lab 3: JDBC Template
+* Lab 4: Spring Data
+
+
+
+
+
+
+
