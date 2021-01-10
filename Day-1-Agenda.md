@@ -6,13 +6,13 @@ I'm your facilitator: [Cameron McKenzie](https://www.youtube.com/c/CameronMcKenz
 
 Complete the [Code Scramble](https://github.com/learn-spring-fast/self-contained/wiki/Code-Scramble!)
 
-## Lecture:
+## [Lecture:](https://www.rpacertified.com/acme/lecture.pdf)
 
 * Chapter 2: Introduction to Spring Boot
 * Chapter 3: Spring Web MVC
 * Chapter 4: Database Integration
 
-## Labs:
+## [Labs:](https://www.rpacertified.com/acme/labs.pdf)
 
 * Lab 1: A RESTful API
 * Lab 2: Spring Web MVC
