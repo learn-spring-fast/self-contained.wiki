@@ -1,5 +1,7 @@
 # Welcome to the Spring Boot Course
 
+Class goes from 10am EST to 6pm EST.
+
 I'm your facilitator: [Cameron McKenzie](https://www.youtube.com/c/CameronMcKenziedotcom) (289) 314-5715
 
 ## Today's Agenda
