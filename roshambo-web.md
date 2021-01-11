@@ -43,14 +43,17 @@ public class WebController {
 
 
 
-
-
-
 ````
 
 
 ````
-
+<html xmlns:th="http://www.thymeleaf.org">
+	<body>
+	
+	<p th:text="'The result was a ' + ${outcome} + '.'"/>
+	
+	</body>
+</html>
 ````
 
 
