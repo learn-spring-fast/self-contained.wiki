@@ -4,9 +4,9 @@
 
 * PC-444500-101 Sruthi 
 
-* PC-444500-102 Mason Yu Jr
+* PC-444500-102 Mason 
 
-* PC-444500-103 Victoria Keating
+* PC-444500-103 Victoria
 
 http://toronto.webagesolutions.com/
 
