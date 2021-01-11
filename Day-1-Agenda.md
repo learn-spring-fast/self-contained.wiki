@@ -14,6 +14,7 @@ Introductions
 * Chapter 2: Introduction to Spring Boot
 * Chapter 3: Spring Web MVC
 * Chapter 4: Database Integration
+* Chapter 5: ORM and JPA
 
 ## [Labs:](https://www.rpacertified.com/acme/labs.pdf)
 
@@ -21,6 +22,7 @@ Introductions
 * Lab 2: Spring Web MVC
 * Lab 3: JDBC Template
 * Lab 4: Spring Data
+* Lab 5: Object Relational Mapping
 
 
 
